@@ -2,7 +2,7 @@
   {
     "title": "VZLA Cambio",
     "description": "Mobile app for tracking VES/USD exchange rates according to BCV, converting cryptocurrencies and world currencies to VES, showing USD/VES and USDT/VES charts and presenting a selection of economy-related news.",
-    "imageUrl": "assets/projects/mainview_Nov2026.jpeg",
+    "imageUrl": "assets/projects/mainview_Nov2_2026.png",
     "tags": ["Android", "Kotlin", "JSON", "Finance", "Jetpack Compose", "Firebase Crashlytics"],
     "liveUrl": "https://play.google.com/store/apps/details?id=com.springwell.vzlacambio",
     "repoUrl": ""
